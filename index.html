@@ -3,11 +3,38 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      (function () {
+        try {
+          if (localStorage.getItem("theme") === "dark") {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
     <title>Anastasia Bolotnikova — robotics researcher</title>
     <meta
       name="description"
       content="Personal page of Anastasia Bolotnikova, robotics researcher working on motion planning and control, perception, and human–robot interaction."
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://anastasiabolotnikova.github.io/" />
+    <meta property="og:title" content="Anastasia Bolotnikova — robotics researcher" />
+    <meta
+      property="og:description"
+      content="Personal page of Anastasia Bolotnikova, robotics researcher working on motion planning and control, perception, and human–robot interaction."
+    />
+    <meta property="og:image" content="https://anastasiabolotnikova.github.io/assets/icons/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Anastasia Bolotnikova — robotics researcher" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Anastasia Bolotnikova — robotics researcher" />
+    <meta
+      name="twitter:description"
+      content="Personal page of Anastasia Bolotnikova, robotics researcher working on motion planning and control, perception, and human–robot interaction."
+    />
+    <meta name="twitter:image" content="https://anastasiabolotnikova.github.io/assets/icons/og-image.jpg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -15,20 +42,42 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="assets/css/site.css" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png" />
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="header-inner">
         <a class="wordmark" href="#top">Anastasia Bolotnikova</a>
-        <nav aria-label="Page">
-          <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#path">Path</a></li>
-            <li><a href="#research">Research</a></li>
-            <li><a href="#cv">CV</a></li>
-          </ul>
-        </nav>
+        <div class="header-actions">
+          <nav aria-label="Page">
+            <ul>
+              <li><a href="#about">About</a></li>
+              <li><a href="#path">Path</a></li>
+              <li><a href="#research">Research</a></li>
+              <li><a href="#cv">CV</a></li>
+            </ul>
+          </nav>
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <line x1="12" y1="2" x2="12" y2="4"></line>
+              <line x1="12" y1="20" x2="12" y2="22"></line>
+              <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+              <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+              <line x1="2" y1="12" x2="4" y2="12"></line>
+              <line x1="20" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+              <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </div>
       </div>
     </header>
 
@@ -67,7 +116,7 @@
           <h2>Professional path</h2>
           <figure class="timeline-frame">
             <img
-              src="doc/photo.png"
+              src="doc/photo.jpg"
               alt="Timeline of studies and research from 2012 to present, including University of Tartu, LIRMM, Université de Montpellier, SoftBank Robotics, EPFL, and LAAS CNRS."
             />
             <figcaption>
@@ -81,7 +130,7 @@
           <div class="work-list">
             <article class="work">
               <img
-                src="doc/sharing.png"
+                src="doc/sharing.jpg"
                 alt="Modular robots assembling a bridge from shared parts, Science Robotics video still."
               />
               <div>
@@ -104,7 +153,7 @@
 
             <article class="work">
               <img
-                src="doc/jojo.png"
+                src="doc/jojo.jpg"
                 alt="Hands guiding a wooden joystick interface for a modular robot."
               />
               <div>
@@ -127,13 +176,13 @@
 
             <article class="work">
               <img
-                src="doc/jojo.png"
+                src="doc/jojo.jpg"
                 alt="Hands guiding a wooden joystick interface for a modular robot."
               />
               <div>
                 <p class="meta">IEEE RA-L · 2023</p>
                 <h3>
-                  <a target="_blank" rel="noopener noreferrer" href="https://www.nature.com/articles/s41467-025-63706-6"
+                  <a target="_blank" rel="noopener noreferrer" href="https://ieeexplore.ieee.org/document/10155264"
                     >Real-time localization for closed-loop control of assistive furniture</a
                   >
                 </h3>
@@ -150,7 +199,7 @@
 
             <article class="work">
               <img
-                src="doc/sii.png"
+                src="doc/sii.jpg"
                 alt="SoftBank humanoid robot during a task-space control demonstration."
               />
               <div>
@@ -172,7 +221,7 @@
 
             <article class="work">
               <img
-                src="doc/ral19.png"
+                src="doc/ral19.jpg"
                 alt="Humanoid robot in contact with a person during physical assistance."
               />
               <div>
@@ -188,7 +237,7 @@
 
             <article class="work">
               <img
-                src="doc/contact.png"
+                src="doc/contact.jpg"
                 alt="Humanoid robot used in a contact-observer experiment."
               />
               <div>
@@ -207,7 +256,7 @@
 
             <article class="work">
               <img
-                src="doc/case.png"
+                src="doc/case.jpg"
                 alt="Humanoid robot in an aircraft manufacturing setting."
               />
               <div>
@@ -230,7 +279,7 @@
           <h2>Curriculum vitae</h2>
           <div class="cv-panel">
             <p>An overview of my professional path, research, and publications</p>
-            <a class="button" target="_blank" rel="noopener noreferrer" href="doc/CV.pdf">Download CV (PDF)</a>
+            <a class="button" target="_blank" rel="noopener noreferrer" href="doc/CV.pdf">View CV (PDF)</a>
           </div>
         </section>
       </div>
@@ -241,5 +290,7 @@
         <p>Anastasia Bolotnikova</p>
       </div>
     </footer>
+    <script src="assets/js/nav.js" defer></script>
+    <script src="assets/js/theme.js" defer></script>
   </body>
 </html>
