@@ -10,15 +10,17 @@
   --max: 52rem;
 }
 
-:root[data-theme="dark"] {
-  --ink: #ece7db;
-  --muted: #a89f8e;
-  --paper: #17140f;
-  --card: #211d16;
-  --line: #3a3428;
-  --accent: #e0776c;
-  --accent-hover: #ec9088;
-  --img-mat: #2a2519;
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #ece7db;
+    --muted: #a89f8e;
+    --paper: #17140f;
+    --card: #211d16;
+    --line: #3a3428;
+    --accent: #e0776c;
+    --accent-hover: #ec9088;
+    --img-mat: #2a2519;
+  }
 }
 
 *,
